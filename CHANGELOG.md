@@ -10,3 +10,8 @@
 
 - Added T-01.txt containing the T-01 user story and acceptance criteria.
 - Updated PROJECT_FEATURES.md with the T-01 feature section.
+
+## T-02: Approve or Reject Loan Applications
+
+- Added T-02.txt containing the T-02 user story and acceptance criteria.
+- Updated PROJECT_FEATURES.md with the T-02 feature section.
