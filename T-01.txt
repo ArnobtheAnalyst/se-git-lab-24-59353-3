@@ -1,0 +1,13 @@
+Card Serial: T-01
+Status: In Progress
+
+User Story:
+
+As a Manager,
+I want to review submitted loan applications and their verification details,
+So that I can ensure loan applications meet the bank's eligibility requirements before making a decision.
+
+Acceptance Criteria:
+
+1. The system displays submitted loan applications with applicant details, requested loan amount, and verification information.
+2. The Manager can review the details and supporting documents.
