@@ -9,3 +9,7 @@
 - Monitor loan repayments and overdue installments.
 - Review and authorize transactions exceeding predefined limits.
 - Generate financial reports and monitor daily transactions, employee performance, customer complaints, and irregularities.
+
+## T-01: Review Submitted Loan Applications
+
+Allows the Manager to review submitted loan applications along with applicant details, requested loan amount, verification information, and supporting documents to verify eligibility before making a decision.
