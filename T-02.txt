@@ -1,0 +1,13 @@
+Card Serial: T-02
+Status: In Progress
+
+User Story:
+
+As a Manager,
+I want to approve or reject loan applications after reviewing them,
+So that I can make the final managerial decision regarding loan approval.
+
+Acceptance Criteria:
+
+1. The Manager can approve or reject loan applications awaiting a decision.
+2. The system updates the application status and records the decision date.
